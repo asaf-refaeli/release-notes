@@ -258,7 +258,7 @@ jobs:
       chart_version: ${{ steps.release.outputs['chart--version'] }}
     steps:
       - id: release
-        uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+        uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
 
       # release-please bumps pyproject.toml but has no uv.lock updater, so the next PR's `uv sync --locked`
       # would fail. Re-lock on the release PR branch so the version bump lands in both files.
